@@ -22,10 +22,11 @@ __2024__
 __2023__
 * New paper: [GRILLBot-v2: Generative Models for Multi-Modal
 Task-Oriented Assistance](https://cdn.amazon.science/f3/75/cbd31079434eaf0c171a1ae0c8a8/grill-tb2-final-2023.pdf), describing the Second Year of the ALexa Prize TaskBot Challenge!
-* My team came 2nd in the 2nd Alexa Prize TaskBot Challenge: [News](https://www.amazon.science/alexa-prize/taskbot-challenge/2022)
+* My team GRILL came 2nd in the 2nd Alexa Prize TaskBot Challenge: [News](https://www.amazon.science/alexa-prize/taskbot-challenge/2022)
 * I moved to Edinburgh for my PhD!
 
 __2022__
+* __October__ I wrote a proposal and will be team lead for Team GRILL for the 2nd Alexa Prize Taskbot Challenge: [News](https://www.amazon.science/alexa-prize/teams/grill-taskbot-challenge-2)
 * __October__ New paper: [VILT: Video Instructions Linking for Complex Tasks](https://dl.acm.org/doi/pdf/10.1145/3552467.3554794) at __ACMM Multimedia 2022__. This is my Master's thesis!
 * __August__ New paper: [GRILLBot: An Assistant for Real-World Tasks](https://aclanthology.org/2022.sigdial-1.63.pdf){:target="_blank"} at __SigDial 2022__.
 * __July__ I ran a Tutorial on [Conversational Information Seeking](https://github.com/grill-lab/CIS-Tutorial-SIGIR2022){:target="_blank"} at __SIGIR 2022__.
